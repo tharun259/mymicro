@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/BankingMicro.iml" filepath="$PROJECT_DIR$/.idea/BankingMicro.iml" />
+      <module fileurl="file://$PROJECT_DIR$/account-service/account-service.iml" filepath="$PROJECT_DIR$/account-service/account-service.iml" />
+      <module fileurl="file://$PROJECT_DIR$/out/production/BankingMicro/user-service.iml" filepath="$PROJECT_DIR$/out/production/BankingMicro/user-service.iml" />
+    </modules>
+  </component>
+</project>
